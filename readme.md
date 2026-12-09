@@ -1,5 +1,8 @@
 <div id="top"></div>
 
+> [!IMPORTANT]
+> **No longer maintained.** This is the source of an earlier version of the Aquarius website. [aqua.network](https://aqua.network/) is now served by a different application, and this code is not deployed there. The code is kept for reference only.
+
 
 <!-- PROJECT SHIELDS -->
 [![Contributors][contributors-shield]][contributors-url]
